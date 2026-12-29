@@ -1,0 +1,7 @@
+# Raw footage and unedited photos: private, never commit
+originals/
+# Intermediate files
+build/
+__pycache__/
+.env*
+.DS_Store
